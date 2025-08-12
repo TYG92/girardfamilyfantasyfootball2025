@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth fonts and base body color */
+html, body, #root { height: 100%; }
+body { @apply bg-gray-950 text-gray-100; }
